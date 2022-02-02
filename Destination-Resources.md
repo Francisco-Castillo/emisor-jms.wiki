@@ -10,4 +10,4 @@ En esta seccion debemos crear las colas de destino que recibiran los mensajes. P
 
 Repetir este procedimiento para cada cola de destino que hayamos definido en connection factory.
 
-**IMPORTANTE**: Los nombres de los destinos físicos deben comenzar con el prefijo Physical, seguidos del nombre JNDI especificado para la cola (sin incluir su prefijo jms/) y deben emplear la notación UpperCamelCase.
+**NOTA**: A los efectos de seguir cierta nomenclatura,los nombres de los destinos físicos deben comenzar con el prefijo Physical, seguidos del nombre JNDI especificado para la cola (sin incluir su prefijo jms/) y deben emplear la notación UpperCamelCase.
