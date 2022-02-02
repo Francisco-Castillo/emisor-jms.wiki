@@ -4,7 +4,10 @@ En esta seccion debemos crear las colas de destino que recibiran los mensajes. P
 
 * Clic en el botón "New...", y espeficar los siguientes valores:
     * JNDI Name: jms/ForgotPassword
+    * Physical Destination Name: PhysicalForgotPassword
     * Resource Type: javax.jms.Queue
 * Clic en el botón "Ok"
 
 Repetir este procedimiento para cada cola de destino que hayamos definido en connection factory.
+
+**IMPORTANTE**: Los nombres de los destinos físicos deben comenzar con el prefijo Physical, seguidos del nombre JNDI especificado para la cola (sin incluir su prefijo jms/) y deben emplear la notación UpperCamelCase.
